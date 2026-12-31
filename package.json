@@ -6,7 +6,7 @@
     "dev": "nodemon server.js"
   },
   "engines": {
-       "node": "26.x"
+    "node": "20.x"
   },
   "keywords": [],
   "author": "",
